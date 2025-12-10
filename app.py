@@ -41,7 +41,7 @@ if st.button("開始鑑定"):
 
     try:
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel(model_name="gemini-1.5-flash", system_instruction=SYSTEM_PROMPT)
+        model = genai.GenerativeModel(model_name="gemini-pro", system_instruction=SYSTEM_PROMPT)
         with st.spinner('大宗師正在翻閱古籍...'):
             response = model.generate_content(user_input)
             st.markdown("---")
@@ -49,3 +49,4 @@ if st.button("開始鑑定"):
             st.success("鑑定完成！")
     except Exception as e:
         st.error(f"發生錯誤：{e}")
+
