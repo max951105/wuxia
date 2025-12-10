@@ -4,7 +4,6 @@ import os
 
 st.set_page_config(page_title="金庸武俠生成器", page_icon="⚔️")
 st.title("⚔️ 金庸風格：自創武功鑑定機")
-st.markdown("### 彰化師範大學 | 國文學系 AI 專案")
 
 # 讀取金鑰
 api_key = st.secrets.get("GOOGLE_API_KEY")
@@ -49,5 +48,6 @@ if st.button("開始鑑定"):
             st.success("鑑定完成！")
     except Exception as e:
         st.error(f"發生錯誤：{e}")
+
 
 
